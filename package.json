@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@typescript/native-preview": "7.0.0-dev.20250916.1",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@pkg/my-package",
+  "exports": {
+    ".": {
+      "require": "./src/index.js",
+      "import": "./src/index.mjs",
+      "default": "./src/index.mjs"
+    }
+  }
+}
